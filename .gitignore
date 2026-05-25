@@ -124,3 +124,4 @@ bazel-*
 .deeptest/
 tptp_test/
 tptp_benchmarks/
+AI_trials/
